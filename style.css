@@ -1,0 +1,59 @@
+body {
+  background-color: #1b1f2a;
+  color: white;
+  padding-top: 70px;
+}
+
+.navbar {
+  background-color: #12151d;
+}
+
+.navbar-brand {
+  color: #ff6b2c;
+  font-weight: bold;
+  font-size: 26px;
+}
+
+.btn-fit {
+  background-color: #ff6b2c;
+  color: white;
+}
+
+.btn-fit:hover {
+  background-color: #e0541a;
+  color: white;
+}
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 80vh;
+}
+
+.title {
+  color: #ff6b2c;
+  margin-bottom: 25px;
+}
+
+.band {
+  background-color: #232838;
+}
+.card {
+  background-color: #2a3043;
+  color: white;
+  border: 1px solid #3a4157;
+}
+.price {
+  color: #ff6b2c;
+  font-size: 22px;
+  font-weight: bold;
+}
+.form-control {
+  background-color: #f9ffeb;
+  color: white;
+  border: 1px solid #f1f1f1;
+}
+footer {
+  background-color: #12151d;
+}
