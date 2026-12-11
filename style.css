@@ -1,3 +1,4 @@
+
 body {
   background-color: #1b1f2a;
   color: white;
@@ -39,21 +40,67 @@ body {
 .band {
   background-color: #232838;
 }
+
 .card {
   background-color: #2a3043;
   color: white;
   border: 1px solid #3a4157;
 }
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
 .price {
   color: #ff6b2c;
   font-size: 22px;
   font-weight: bold;
 }
+
 .form-control {
   background-color: #f9ffeb;
-  color: white;
+  color: #12151d;
   border: 1px solid #f1f1f1;
 }
+
+.form-control:focus {
+  background-color: #f9ffeb;
+  color: #12151d;
+  border-color: #ff6b2c;
+  box-shadow: 0 0 0 0.2rem rgba(255, 107, 44, 0.25);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ff6b2c;
+  outline-offset: 3px;
+}
+
 footer {
   background-color: #12151d;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 65vh;
+  }
+
+  .navbar-brand {
+    font-size: 23px;
+  }
+
+  .title {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 55vh;
+  }
+
+  .price {
+    font-size: 20px;
+  }
 }
